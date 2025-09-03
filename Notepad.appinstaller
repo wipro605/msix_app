@@ -1,0 +1,16 @@
+<AppInstaller
+    Uri="C:\inetpub\wwwroot\msixapp\Notepad.appinstaller"
+    xmlns="http://schemas.microsoft.com/appx/appinstaller/2017/2">
+  <MainPackage
+      Name="Notepad"
+      Publisher="CN=MyCompany"
+      Version="1.0.0.0"
+      ProcessorArchitecture="x64"
+      Uri="C:\inetpub\wwwroot\msixapp\Notepad-x64.msix" />
+  <UpdateSettings>
+    <OnLaunch
+        HoursBetweenUpdateChecks="1"
+        ShowPrompt="true"
+        UpdateBlocksActivation="false" />
+  </UpdateSettings>
+</AppInstaller>
